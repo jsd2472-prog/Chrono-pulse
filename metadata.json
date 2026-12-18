@@ -1,0 +1,6 @@
+{
+  "name": "ChronoPulse",
+  "description": "Wear OS 6 Yin-Yang Roman Numeral Watch Face (WFF v4) with customizable Steps, Battery, Weather, and Heart Rate complications, ambient mode preview, and live WFF XML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer titanium bezel ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,23 A31,31 0 1,0 54,85 A31,31 0 1,0 54,23 Z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FFC9C3B8" />
+    <!-- Dark Yin base circle -->
+    <path
+        android:fillColor="#FF111317"
+        android:pathData="M54,25 A29,29 0 1,0 54,83 A29,29 0 1,0 54,25 Z" />
+    <!-- Light Yang S-curve half (left/top lobe) -->
+    <path
+        android:fillColor="#FFF1EDE4"
+        android:pathData="M54,25 A29,29 0 0,0 54,83 A14.5,14.5 0 0,1 54,54 A14.5,14.5 0 0,0 54,25 Z" />
+    <!-- Luminous watch hour hand (toward 10 o'clock) -->
+    <path
+        android:fillColor="#FF2A2E35"
+        android:pathData="M54,54 L39,45 L41,42.5 L55.5,51.5 Z" />
+    <!-- Luminous watch minute hand (toward 1:30) -->
+    <path
+        android:fillColor="#FFE5E7EB"
+        android:pathData="M54,54 L67,33 L69.5,35 L56.5,55.5 Z" />
+    <!-- Electric accent second hand -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M54,54 L57,78"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FFD9C38C"
+        android:strokeLineCap="round" />
+    <!-- Center polished pinion -->
+    <path
+        android:fillColor="#FFF1EDE4"
+        android:pathData="M54,50.8 A3.2,3.2 0 1,0 54,57.2 A3.2,3.2 0 1,0 54,50.8 Z" />
+    <path
+        android:fillColor="#FF111317"
+        android:pathData="M54,52.5 A1.5,1.5 0 1,0 54,55.5 A1.5,1.5 0 1,0 54,52.5 Z" />
+</vector>

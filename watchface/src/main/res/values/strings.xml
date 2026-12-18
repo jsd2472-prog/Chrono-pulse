@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_face_name">ChronoPulse Yin-Yang</string>
+    <string name="wff_theme_label">Dial Palette</string>
+    <string name="wff_theme_yinyang_classic">Yin-Yang Classic</string>
+    <string name="wff_theme_obsidian_gold">Obsidian &amp; Gold</string>
+    <string name="wff_theme_slate_volt">Titanium &amp; Volt</string>
+    <string name="wff_theme_midnight_sapphire">Midnight Sapphire</string>
+    <string name="wff_theme_emerald_horology">Emerald Horology</string>
+    <string name="wff_theme_crimson_chrono">Crimson Chrono</string>
+    <string name="wff_theme_terracotta_clay">Terracotta Clay</string>
+    <string name="wff_theme_amethyst_dusk">Amethyst Dusk</string>
+    <string name="wff_dial_style_label">Dial Style</string>
+    <string name="wff_dial_hybrid">Hybrid Analog + Digital</string>
+    <string name="wff_dial_analog">Classic Analog</string>
+    <string name="wff_dial_digital">Digital Focus</string>
+    <string name="wff_show_seconds_label">Sweeping Second Hand</string>
+    <string name="wff_show_digital_label">Upper Lobe Digital Clock</string>
+    <string name="wff_flavor_classic">Yin-Yang Classic</string>
+    <string name="wff_flavor_fitness">Active Chrono</string>
+    <string name="wff_flavor_gold">Luxe Horology</string>
+    <string name="wff_flavor_minimal">Emerald Zen</string>
+    <string name="slot_steps_arc">Top-Right White Yin-Yang Arc</string>
+    <string name="slot_battery_arc">Inner Dark Yin-Yang Arc</string>
+    <string name="slot_weather_right">Right Field (3 o\'clock)</string>
+    <string name="slot_heart_bottom">Lower Dark Lobe (6 o\'clock)</string>
+</resources>

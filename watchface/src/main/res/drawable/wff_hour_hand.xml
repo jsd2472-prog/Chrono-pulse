@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="155dp"
+    android:viewportWidth="24"
+    android:viewportHeight="155">
+    <!-- Faceted metallic silver hour hand (left bevel light, right bevel brushed steel) -->
+    <path
+        android:fillColor="#FFE8EBF0"
+        android:pathData="M12,4 L5,132 L12,148 Z" />
+    <path
+        android:fillColor="#FF8E96A3"
+        android:pathData="M12,4 L19,132 L12,148 Z" />
+</vector>

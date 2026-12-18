@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="450dp"
+    android:height="450dp"
+    android:viewportWidth="450"
+    android:viewportHeight="450">
+    <!-- Pure white tilted Yang S-curve half tinted dynamically by [CONFIGURATION.theme_color.0] -->
+    <group
+        android:pivotX="225"
+        android:pivotY="225"
+        android:rotation="14">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M225,0 A225,225 0 0,0 225,450 A112.5,112.5 0 0,1 225,225 A112.5,112.5 0 0,0 225,0 Z" />
+    </group>
+</vector>

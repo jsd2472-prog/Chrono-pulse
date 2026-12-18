@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ChronoPulse</string>
+    <string name="app_subtitle">Wear OS 6 Watch Face Studio</string>
+
+    <!-- Navigation destinations -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_style">Style</string>
+    <string name="nav_wff_spec">WFF v4</string>
+
+    <!-- Watch Face Format v4 user configuration labels -->
+    <string name="wff_theme_label">Dial Palette</string>
+    <string name="wff_theme_yinyang_classic">Yin-Yang Classic</string>
+    <string name="wff_theme_obsidian_gold">Obsidian &amp; Gold</string>
+    <string name="wff_theme_slate_volt">Titanium &amp; Volt</string>
+    <string name="wff_theme_midnight_sapphire">Midnight Sapphire</string>
+    <string name="wff_theme_emerald_horology">Emerald Horology</string>
+    <string name="wff_theme_crimson_chrono">Crimson Chrono</string>
+    <string name="wff_theme_terracotta_clay">Terracotta Clay</string>
+    <string name="wff_theme_amethyst_dusk">Amethyst Dusk</string>
+    <string name="wff_theme_custom">Custom Mix</string>
+    <string name="wff_dial_style_label">Dial Style</string>
+    <string name="wff_dial_hybrid">Hybrid Analog + Digital</string>
+    <string name="wff_dial_analog">Minimalist Analog</string>
+    <string name="wff_dial_digital">Expressive Digital</string>
+    <string name="wff_show_seconds_label">Sweeping Second Hand</string>
+    <string name="wff_show_digital_label">Upper Lobe Digital Clock</string>
+    <string name="wff_flavor_classic">Yin-Yang Classic</string>
+    <string name="wff_flavor_fitness">Active Chrono</string>
+    <string name="wff_flavor_gold">Luxe Horology</string>
+    <string name="wff_flavor_minimal">Pure Zenith</string>
+
+    <!-- Complication slot labels -->
+    <string name="slot_steps_arc">Top-Right White Yin-Yang Arc</string>
+    <string name="slot_battery_arc">Lower-Center Yin-Yang Arc</string>
+    <string name="slot_weather_right">Right Field (3 o\'clock)</string>
+    <string name="slot_heart_bottom">Lower Dark Lobe (6 o\'clock)</string>
+
+    <!-- Studio actions & hints -->
+    <string name="action_ambient_mode">Ambient AOD</string>
+    <string name="action_interactive_mode">Interactive</string>
+    <string name="action_compare_photo">Reference</string>
+    <string name="action_copy_xml">Copy XML</string>
+    <string name="action_share_xml">Share</string>
+    <string name="action_reset_defaults">Reset to Photo Default</string>
+    <string name="hint_tap_slot">Tap any complication directly on the watch face to swap it</string>
+    <string name="picker_sheet_title">Customize Complication</string>
+    <string name="sandbox_title">Live Complication Simulator</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="cd_watch_crown">Watch crown button to toggle Interactive and Always-On Ambient mode</string>
+    <string name="cd_reference_photo">Reference Yin-Yang watch face photo</string>
+</resources>

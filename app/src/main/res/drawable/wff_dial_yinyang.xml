@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="450dp"
+    android:height="450dp"
+    android:viewportWidth="450"
+    android:viewportHeight="450">
+    <!-- Full dark Yin circular base -->
+    <path
+        android:fillColor="#FF121417"
+        android:pathData="M225,0 A225,225 0 1,1 225,450 A225,225 0 1,1 225,0 Z" />
+    <!-- Light Yang S-curve left & upper lobe tilted +14 degrees -->
+    <group
+        android:pivotX="225"
+        android:pivotY="225"
+        android:rotation="14">
+        <path
+            android:fillColor="#FFF1EDE4"
+            android:pathData="M225,0 A225,225 0 0,0 225,450 A112.5,112.5 0 0,1 225,225 A112.5,112.5 0 0,0 225,0 Z" />
+    </group>
+</vector>

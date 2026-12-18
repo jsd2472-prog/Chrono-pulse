@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-feature android:name="android.hardware.type.watch" />
+
+    <!-- Standalone Wear OS 6 Watch Face Format v4 bundle (resource-only, no executable code) -->
+    <application
+        android:hasCode="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/watch_face_name">
+
+        <property
+            android:name="com.google.wear.watchface.format.version"
+            android:value="4" />
+
+        <property
+            android:name="com.google.wear.watchface.format.publisher"
+            android:value="ChronoPulse-1.0" />
+
+        <meta-data
+            android:name="com.google.android.wearable.standalone"
+            android:value="true" />
+    </application>
+</manifest>
